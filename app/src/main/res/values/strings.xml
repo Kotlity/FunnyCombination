@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Funny Combination</string>
+    <string name="loading">Loading…</string>
+    <string name="play">Грати</string>
+    <string name="high_score">High Score</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="exit">Вихід</string>
+    <string name="level_up">Level Up!</string>
+    <string name="wrong_combination">Wrong combination</string>
+    <string name="game_over">Game Over</string>
+    <string name="go_to_menu">Головне меню</string>
+    <string name="play_again">Грати знову</string>
+    <string name="no_high_scores">No high scores yet</string>
+    <string name="sorted_desc_long">Sorted by length: highest first</string>
+    <string name="sorted_asc_long">Sorted by length: lowest first</string>
+    <string name="label_date">Date</string>
+    <string name="label_length">Length</string>
+</resources>
